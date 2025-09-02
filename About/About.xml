@@ -11,6 +11,7 @@
     <li>
       <packageId>rim.job.world</packageId>
       <displayName>RimJobWorld</displayName>
+      <downloadUrl>https://gitgud.io/Ed86/rjw</downloadUrl>
     </li>
   </modDependencies>
   <loadAfter>
