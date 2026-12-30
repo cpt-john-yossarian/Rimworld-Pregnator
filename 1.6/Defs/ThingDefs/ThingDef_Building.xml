@@ -3,7 +3,7 @@
     <ThingDef ParentName="BuildingBase">
         <defName>DNP_Pod</defName>
         <label>breeding pod</label>
-        <description>A</description>
+        <description>A slimy pod grown by pregnators to hold a captive. It keeps the victim alive while the hive's young grow inside them. Open or destroy it to free the captive.</description>
         <thingClass>Insect_Library.InsectPod</thingClass>
         <graphicData>
             <texPath>Pod/Pod</texPath>

@@ -4,7 +4,7 @@
   <JobDef>
     <defName>BuildPod</defName>
     <driverClass>Insect_Library.JobDriver_CarryVictimToHive</driverClass>
-    <reportString>captiving TargetA to breeding pod.</reportString>
+    <reportString>taking TargetA to a breeding pod.</reportString>
     <modExtensions>
       <li Class="Insect_Library.ModExtension_PodJob">
         <buildPodRadius>10</buildPodRadius>        <!-- 已巢穴为原点，在半径内寻找目标建筑Pod -->

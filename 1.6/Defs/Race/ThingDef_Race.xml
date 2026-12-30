@@ -3,7 +3,7 @@
     <ThingDef ParentName="BaseInsect">
         <defName>Pregnator</defName>
         <label>pregnator</label>
-        <description>A medium-sized bioengineered insectoid the size of a dog. The pregnator is capable of impregnating humanoid females, making unfortunate victims gestate offspring for hive. It's dangerous in combat, but slow on open ground.</description>
+        <description>A medium-sized bioengineered insectoid the size of a dog. The pregnator is capable of impregnating humanoid females, forcing its victims to carry offspring for the hive. It's dangerous in combat, but slow on open ground.</description>
         <statBases>
           <MoveSpeed>3.65</MoveSpeed>
           <ComfyTemperatureMin>-25</ComfyTemperatureMin>

@@ -2,45 +2,45 @@
 <Defs>
     <ThoughtDef>
         <defName>DNP_AlienPregnancy</defName>
-        <label>pregnancy(xeno)</label>
+        <label>pregnancy (xeno)</label>
         <workerClass>ThoughtWorker_Hediff</workerClass>
         <hediff>DNP_Pregnancy</hediff>
         <validWhileDespawned>true</validWhileDespawned>
-        <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+        <developmentalStageFilter>Adult</developmentalStageFilter>
         <stages>
           <li>
-            <label>feel something worng</label>
+            <label>something feels wrong</label>
             <description>They implanted something inside me!</description>
             <baseMoodEffect>-6</baseMoodEffect>
           </li>
           <li>
-            <label>strange vomitting</label>
-            <description>My belly... i feel unconfortable.</description>
+            <label>strange vomiting</label>
+            <description>My belly... I feel sick.</description>
             <baseMoodEffect>-12</baseMoodEffect>
           </li>
           <li>
             <label>terrible feeling</label>
-            <description>There must be something! and its growing in my body!</description>
+            <description>There's something in there, and it's growing inside my body!</description>
             <baseMoodEffect>-20</baseMoodEffect>
           </li>
           <li>
             <label>xeno pregnancy</label>
-            <description>My body is bearing something!. Am I going to die?</description>
+            <description>My body is carrying something! Am I going to die?</description>
             <baseMoodEffect>-26</baseMoodEffect>
           </li>
           <li>
             <label>xeno growth</label>
-            <description>its moving in my body! my belly swelled like never before.</description>
+            <description>It's moving inside my body! My belly has never been this swollen.</description>
             <baseMoodEffect>-32</baseMoodEffect>
           </li>
           <li>
-            <label>matured xeno in body</label>
-            <description>help...my belly....they are kicking inside already!</description>
+            <label>matured xeno in the body</label>
+            <description>Help... my belly... they are already kicking inside!</description>
             <baseMoodEffect>-38</baseMoodEffect>
           </li>
           <li>
             <label>giving birth</label>
-            <description>please...help me....take....it.away...</description>
+            <description>Please... help me... take... it... away...</description>
             <baseMoodEffect>-44</baseMoodEffect>
           </li>
         </stages>

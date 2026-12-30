@@ -5,7 +5,7 @@
     <defName>DNP_Pregnancy</defName>
     <label>pregnant</label>
     <debugLabelExtra>xeno</debugLabelExtra>
-    <description>Embryo of aggressive reproductive organisms has implanted and gestating in victim's body, it may not kill the host but will result in indelible mental trauma.</description>
+    <description>The embryo of an aggressive insectoid has implanted and is growing in the victim's body. It may not kill the host, but it will leave lasting mental trauma.</description>
     <hediffClass>Insect_Library.Hediff_Seeded</hediffClass>
     <defaultLabelColor>(0.9, 1.0, 0.35)</defaultLabelColor>
     <isBad>true</isBad>
@@ -36,7 +36,7 @@
         </capMods>
       </li>
       <li>
-        <label>gestate</label>
+        <label>gestating</label>
         <minSeverity>0.4</minSeverity>
         <hungerRateFactorOffset>0.1</hungerRateFactorOffset>
         <vomitMtbDays>2.5</vomitMtbDays>
@@ -52,7 +52,7 @@
         </capMods>
       </li>
       <li>
-        <label>incubate</label>
+        <label>incubating</label>
         <minSeverity>0.5</minSeverity>
         <hungerRateFactorOffset>0.2</hungerRateFactorOffset>
         <vomitMtbDays>2.5</vomitMtbDays>
@@ -133,7 +133,7 @@
   <HediffDef>
     <defName>DNP_Postpartum</defName>
     <label>postpartum weakness</label>
-    <description>This poor women has been forced to give birth to an alien brood, which traumatized her physically and mentally</description>
+    <description>The victim was forced to give birth to an alien brood, which has left them weak and traumatized.</description>
     <hediffClass>HediffWithComps</hediffClass>
     <initialSeverity>1</initialSeverity>
     <maxSeverity>1</maxSeverity>
