@@ -5,7 +5,6 @@
   <url>https://github.com/cpt-john-yossarian/Rimworld-Pregnator.git</url>
 	<packageId>AOBA.Pregnator</packageId>
 	<supportedVersions>
-		<li>1.5</li>
 		<li>1.6</li>
 	</supportedVersions>
   <modDependencies>
