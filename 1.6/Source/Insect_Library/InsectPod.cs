@@ -103,7 +103,7 @@ namespace Insect_Library
             {
                 this.Seed?.Tick();
                 this.Pawn.needs.NeedsTrackerTickInterval(150);
-                if (Pawn.needs?.food.CurLevel != null)
+                if (Pawn.needs?.food != null)
                 {
                     Pawn.needs.food.CurLevel = 1f;
                 }

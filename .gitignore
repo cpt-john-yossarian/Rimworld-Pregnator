@@ -11,3 +11,5 @@
 /_Source/.vs/Insect_Library/FileContentIndex/d5ecfe83-1ef2-44e4-90a0-48a367c7d713.vsidx
 *.vsidx
 /_Source/.vs/Insect_Library/FileContentIndex/f50d7b94-4ca7-4ed8-a74b-3fd46d6285f1.vsidx
+
+**/obj/

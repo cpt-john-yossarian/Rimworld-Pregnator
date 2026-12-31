@@ -13,6 +13,11 @@
       <displayName>RimJobWorld</displayName>
       <downloadUrl>https://gitgud.io/Ed86/rjw</downloadUrl>
     </li>
+    <li>
+      <packageId>cptyossarian.rjwadultsonly</packageId>
+      <displayName>RJW Adults Only</displayName>
+      <downloadUrl>https://gitgud.io/cptyossarian/rjw-adults-only</downloadUrl>
+    </li>
   </modDependencies>
   <loadAfter>
     <li>Ludeon.RimWorld</li>
